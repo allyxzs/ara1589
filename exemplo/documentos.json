@@ -1,0 +1,77 @@
+{
+  "referenceDate": "2026-12-18",
+  "items": [
+    {
+      "label": "Plot deed copy",
+      "amount": 0,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": -30,
+      "group": "documents"
+    },
+    {
+      "label": "Concession contract",
+      "amount": 4200,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": -10,
+      "group": "plot"
+    },
+    {
+      "label": "Memorial stone quote",
+      "amount": 1800,
+      "weight": 3,
+      "done": false,
+      "flag": true,
+      "days": 14,
+      "group": "memorial"
+    },
+    {
+      "label": "Engraving proof approval",
+      "amount": 250,
+      "weight": 3,
+      "done": false,
+      "flag": false,
+      "days": 7,
+      "group": "memorial"
+    },
+    {
+      "label": "Maintenance fund payment",
+      "amount": 600,
+      "weight": 2,
+      "done": true,
+      "flag": false,
+      "days": -5,
+      "group": "plot"
+    },
+    {
+      "label": "Family authorization letters",
+      "amount": 0,
+      "weight": 4,
+      "done": false,
+      "flag": false,
+      "days": -3,
+      "group": "documents"
+    },
+    {
+      "label": "Photo for the memorial",
+      "amount": 80,
+      "weight": 1,
+      "done": false,
+      "flag": true,
+      "days": 21,
+      "group": "memorial"
+    },
+    {
+      "label": "Burial permit copy",
+      "amount": 45,
+      "weight": 5,
+      "done": true,
+      "flag": false,
+      "days": -20,
+      "group": "documents"
+    }
+  ]
+}
